@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Mini Project</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+        .main_heading {
+            font-family: "Roboto";
+            font-size: 25px;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .controls{
+            margin-bottom:20px;
+            text-align: center;
+        }
+
+        #products{
+            display:flex;
+            flex-wrap:wrap;
+            gap:20px;
+            
+        }
+
+        .card{
+            width:250px;
+            border:1px solid #ccc;
+            border-radius:10px;
+            padding:15px;
+            text-align:center;
+        }
+
+        .card img{
+            width:150px;
+            height:150px;
+            object-fit:contain;
+        }
+
+        button{
+            padding:8px 12px;
+            cursor:pointer;
+            background-color: azure;
+            color: black;
+            border: 4px;
+        }
+
+        #cartTotal{
+            margin-top:20px;
+            font-size:20px;
+            font-weight:bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 class="main_heading">Mini E-Commerce Store</h1>
+
+    <div class="controls">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Product"
+        >
+
+        <select id="category">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="jewelery">Jewelery</option>
+            <option value="men's clothing">Men's Clothing</option>
+            <option value="women's clothing">Women's Clothing</option>
+        </select>
+
+        <button onclick="sortLowToHigh()">
+            Sort Price
+        </button>
+
+    </div>
+
+    <div id="products"></div>
+
+    <h2 id="cartTotal">
+        Cart Total: ₹0
+    </h2>
+
+    <script src="seventh.2.js"></script>
+
+</body>
+</html>
